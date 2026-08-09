@@ -1,0 +1,6 @@
+{
+  "name": "Beat DNA Studio",
+  "description": "AI Beat Analyzer, Producer DNA, Sound DNA & Remix Prompt Studio",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Subtle shimmer animation for CTA highlight buttons */
+  @keyframes buttonShimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+
+  .animate-shimmer {
+    background-size: 200% 100%;
+    animation: buttonShimmer 3s infinite linear;
+  }
+}
+
+/* Global button interactive defaults for noticeable hover highlights */
+button {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+button:hover:not(:disabled) {
+  cursor: pointer;
+  filter: brightness(1.15);
+}
+
+button:active:not(:disabled) {
+  transform: scale(0.97);
+}
